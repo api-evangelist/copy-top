@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-copy.top is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://copy.top
+copy.top is an independent, non-custodial, multichain copy trading web app (not affiliated with fomo or pump.fun). It ranks named traders from the fomo app and from pumpfun on a public leaderboard by realized pnl, shows each trader's track record, and copies their buys and sells from the user's own wallet, on Solana, Base, BNB Chain, Ethereum, Robinhood Chain and Arc. Its public developer surface is read-only data: a REST API under https://copy.top/v1 described by an OpenAPI document, and a remote MCP server at https://copy.top/mcp, exposing trader leaderboards, wallet profiles, live trades, hot coins, alerts and Hyperliquid perp trader and market data; basic use needs no key, and a free API key raises limits and adds alert webhooks. Crypto trading is risky and users can lose money.
+
+**Areas:** Company · Crypto · Copy Trading · Trading Data · Solana · Hyperliquid · Leaderboards · MCP · Blockchain
+
+## copy.top on APIs.io
+
+Everything profiled for copy.top is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/copy-top/](https://apis.io/providers/copy-top/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [copy.top Account API](https://apis.io/apis/copy-top/copy-top-account-api/) — The account API from copy.top, for account.
+- [copy.top Agent API](https://apis.io/apis/copy-top/copy-top-agent-api/) — The agent API from copy.top, for agent.
+- [copy.top Coins API](https://apis.io/apis/copy-top/copy-top-coins-api/) — The coins API from copy.top, for coins.
+- [copy.top Feed API](https://apis.io/apis/copy-top/copy-top-feed-api/) — The feed API from copy.top, for feed.
+- [copy.top Hyperliquid API](https://apis.io/apis/copy-top/copy-top-hyperliquid-api/) — The hyperliquid API from copy.top, for hyperliquid.
+- [copy.top Signals API](https://apis.io/apis/copy-top/copy-top-signals-api/) — The signals API from copy.top, for signals.
+- [copy.top Traders API](https://apis.io/apis/copy-top/copy-top-traders-api/) — The traders API from copy.top, for traders.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Copy Top Webhooks](https://apis.io/asyncapis/copy-top/copy-top-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [copy.top Agentic Access](https://apis.io/agentic-access/copy-top/copy-top-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [copy.top Openapi Overlay](https://apis.io/overlays/copy-top/copy-top-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [copy.top API Rules](https://apis.io/rules/copy-top/copy-top-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [copy.top Authentication](https://apis.io/security/copy-top/copy-top-authentication/)
+- [copy.top Domain Security](https://apis.io/security/copy-top/copy-top-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [copy.top Plans Pricing](https://apis.io/plans/copy-top/copy-top-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [copy.top Rate Limits](https://apis.io/rate-limits/copy-top/copy-top-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://copy.top)
+- [Documentation](https://copy.top/docs)
+- [Getting started](https://copy.top/docs/quickstart)
+- [Pricing](https://copy.top/pricing)
+- [Support](https://copy.top/help)
+- [Changelog](https://copy.top/docs/changelog)
+- [Blog](https://copy.top/blog)
+- [Terms of service](https://copy.top/terms)
+- [Privacy policy](https://copy.top/privacy)
+- [GitHub](https://github.com/copydottop)
+- [Status](https://copy.top/v1/status)
+
+## API Evangelist rating
+
+**Kin Score 64.7** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 54.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 66.2 |
+| Developer ergonomics | 77.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 44.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 23.1** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/copy-top/](https://apis.io/providers/copy-top/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for copy.top: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/copy-top/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
