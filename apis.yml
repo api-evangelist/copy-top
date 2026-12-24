@@ -1,0 +1,30 @@
+aid: copy-top
+name: copy.top
+description: 'copy.top is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/copy-top/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://copy.top
+- type: Documentation
+  url: https://copy.top/developers
+x-submission-notes: 'Kin 2026-12-24: list it (reverses the 11-16 decline; now has a public API). Leaderboards,
+  trades and trader analysis for fomo, pump.fun and Hyperliquid; data only, places no orders; independent
+  of those platforms. OpenAPI https://copy.top/v1/openapi.json ; MCP server https://copy.top/mcp ; llms.txt
+  https://copy.top/llms.txt'
+x-submission-probe: '12-24: root 200, docs 200, OpenAPI 200, keyless test call 200, invented path 404'
